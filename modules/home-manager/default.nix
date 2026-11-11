@@ -9,6 +9,7 @@
     ./clipboard.nix
     ./firefox.nix
     ./git.nix
+    ./helium.nix
     ./kitty.nix
     ./librewolf.nix
     ./mpv.nix

@@ -80,6 +80,12 @@
       flake = false;
     };
 
+    # Helium browser (repackaged .deb) with a Home Manager module.
+    helium = {
+      url = "github:oxcl/nix-flake-helium-browser";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     nix-craftapps = {
       url = "github:olafkfreund/nix-craftapps";
       inputs.nixpkgs.follows = "nixpkgs";
