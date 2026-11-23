@@ -230,6 +230,8 @@ in
     # Declarative settings: ~/.claude/settings.json
     settings = {
       theme = "dark";
+      model = "claude-opus-5-5";
+      effortLevel = "medium";
 
       statusLine = {
         type = "command";
