@@ -17,6 +17,7 @@
       ./steam.nix
       ./stirling.nix
       ./nautilus.nix
+      ./ntfs.nix
       ./user.nix
       ./wireshark.nix
       ./X11.nix
